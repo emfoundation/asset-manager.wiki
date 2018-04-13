@@ -38,7 +38,7 @@
 
      5. List: `Done`, Label: `None`
 
-#### Issue now ready to push to live
+#### Issue now ready to push to live and close
 
 
 
