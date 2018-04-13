@@ -36,9 +36,9 @@
 
 #### Testers to feedback, if bug found return to 2. else @asimonw to move...
 
-     List: `Done`, Label: `None`
+     5. List: `Done`, Label: `None`
 
-5. Issue now ready to push to live
+#### Issue now ready to push to live
 
 
 
