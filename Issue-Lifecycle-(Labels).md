@@ -1,5 +1,15 @@
 ### A guide to managing our issues through their lifecycle.
 
+#### Buckets
+`To Do`, `In Progress`, `Done`
+
+#### Labels
+`In Progress`, `Awaiting Review`, `Please Test`
+<br>
+<br>
+
+### Issue Lifecycle
+
 #### Incoming issue...
 
 1. List: `To Do`, Label: `None`
