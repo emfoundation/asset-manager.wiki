@@ -29,14 +29,16 @@
 
 4. Merge to develop, push to staging,
  
-   List: `Done`, Label: `Please Test`
+   List: `In Progress`, Label: `Please Test`
 
    Reference required testers in comment
 
 
-#### Testers to feedback, if bug found return to 2. else...
+#### Testers to feedback, if bug found return to 2. else @asimonw to move...
 
-5. Push to live, @asimonw to close
+     List: `Done`, Label: `None`
+
+5. Issue now ready to push to live
 
 
 
